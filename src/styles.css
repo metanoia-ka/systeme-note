@@ -1,0 +1,26 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+  
+h1, h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+app-root {
+    width: 100%;
+    max-width: 800px;
+}
+  
+app-product-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+  
